@@ -8,7 +8,7 @@ Welcome to the official GitHub organization of **Minecraftica**. Here we distrib
 
 ---
 
-## Standalone Multi-Version Releases · 多版本独立发行模组
+## Standalone Multi-Version Releases · 多版本独立发行模组 (`v0.1.0-beta.2`)
 
 All standalone releases below are **zero-dependency single JARs** — drop straight into `mods/`, **no Kotlin for Forge or extra library mods required**.
 
@@ -16,8 +16,8 @@ All standalone releases below are **zero-dependency single JARs** — drop strai
 
 | Mod | `modId` | Supported Versions | Highlights | Repository & Releases |
 | :--- | :--- | :--- | :--- | :--- |
-| **Structural Collapse Engine** (结构坍塌引擎) | `minecraftica_collapse` | **MC 1.20.1** (Forge 47 / NeoForge 47.1)<br/>**MC 1.21.1** (NeoForge 21.1) | Opt-in structural support analysis, asymmetric toppling, mid-air flexural fracture, explorable 90° ruins, localized center-bay pancake cave-ins, walkable resting-slope ramps, one-click blueprint restoration, and first-class compatibility with Embeddium, Oculus, Valkyrien Skies 2, Create 6 & Spatial Zone Rules. | [Minecraftica/structural-collapse](https://github.com/Minecraftica/structural-collapse) · [Releases](https://github.com/Minecraftica/structural-collapse/releases) |
-| **Spatial Zone Rules Engine** (空间区域规则引擎) | `minecraftica_zone_rules` | **MC 1.20.1** (Forge 47 / NeoForge 47.1)<br/>**MC 1.21.1** (NeoForge 21.1) | Modular opt-in spatial rule engine with composite zones, nested priority stacks (`L0`–`L3`), safety-caged survival rules, custom gravity/physics zones, datapack support, and seamless live integration with Structural Collapse Engine. | [Minecraftica/spatial-zone-rules](https://github.com/Minecraftica/spatial-zone-rules) · [Releases](https://github.com/Minecraftica/spatial-zone-rules/releases) |
+| **Structural Collapse Engine** (结构坍塌引擎) | `minecraftica_collapse` | **MC 1.20.1** (Forge 47 / NeoForge 47.1)<br/>**MC 1.21.1** (NeoForge 21.1) | Opt-in structural support analysis, asymmetric toppling, mid-air flexural fracture, explorable 90° ruins, localized center-bay pancake cave-ins, walkable resting-slope ramps, one-click blueprint restoration, **zero-command Collapse Surveyor item + 3-tab Obsidian Console with Hero Physics Spectrum + pixel-snapped HUD pills**, and first-class compatibility with Embeddium, Oculus, Valkyrien Skies 2, Create 6 & Spatial Zone Rules. | [Minecraftica/structural-collapse](https://github.com/Minecraftica/structural-collapse) · [Releases](https://github.com/Minecraftica/structural-collapse/releases) |
+| **Spatial Zone Rules Engine** (空间区域规则引擎) | `minecraftica_zone_rules` | **MC 1.20.1** (Forge 47 / NeoForge 47.1)<br/>**MC 1.21.1** (NeoForge 21.1) | Modular opt-in spatial rule engine with composite zones, nested priority stacks (`L0`–`L3`), safety-caged survival rules, custom gravity/physics & ambient fog zones, **Obsidian Precision Config UI with inline RGB Color Picker, full bilingual localization, Mods List Config & keybinds**, datapack support, and seamless live integration with Structural Collapse Engine. | [Minecraftica/spatial-zone-rules](https://github.com/Minecraftica/spatial-zone-rules) · [Releases](https://github.com/Minecraftica/spatial-zone-rules/releases) |
 
 ---
 
