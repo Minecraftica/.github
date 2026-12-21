@@ -2,6 +2,8 @@
 
 **Technology-Fantasy Minecraft Modding Ecosystem · 科技奇幻 Minecraft 模组生态**
 
+> **Interactive Exhibition Hall & Download Portal · 交互式官方模组展厅**：[https://minecraftica.github.io](https://minecraftica.github.io)（在线试玩物理光谱坍塌沙盒、方形/球形空间规则模拟与一键版本下载）
+
 Welcome to the official GitHub organization of **Minecraftica**. Here we distribute our standalone multi-version utility & physics mods, documentation, example configurations, and issue trackers.
 
 欢迎来到 **Minecraftica** 官方 GitHub 组织。这里集中发布我们的多版本独立模组发行版、文档、配置示例与问题反馈通道。
